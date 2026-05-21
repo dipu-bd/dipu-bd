@@ -1,5 +1,10 @@
 <div align="center">
   <h1>Sudipto Chandra</h1>
+  <p>
+    <a href="https://github.com/dipu-bd">GitHub</a> |
+    <a href="https://www.linkedin.com/in/sudiptochandra">LinkedIn</a> |
+    <a href="https://github.com/dipu-bd?tab=repositories">Projects</a>
+  </p>
   <p><strong>Software Engineer</strong> building practical products with Python, React, Flutter, and Spring Boot.</p>
   <p>Open to collaboration on impactful open-source tools and product engineering work.</p>
   <p>
@@ -10,11 +15,6 @@
     <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
     <img alt="Java" src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" />
     <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white" />
-  </p>
-  <p>
-    <a href="https://github.com/dipu-bd">GitHub</a> |
-    <a href="https://www.linkedin.com/in/sudiptochandra">LinkedIn</a> |
-    <a href="https://github.com/dipu-bd?tab=repositories">Projects</a>
   </p>
 </div>
 
