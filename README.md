@@ -28,8 +28,8 @@
 
 - 🔐 [**hashlib**](https://github.com/bitanon/hashlib): Pure Dart cryptography utilities, built as a reusable package for secure hashing and key-derivation workflows.
 - 📚 [**lightnovel-crawler**](https://github.com/lncrawl/lightnovel-crawler): Large open-source e-book tooling project trusted by a broad developer and reader community.
-- 🤖 [**craft-moran-ocr**](https://github.com/dipu-bd/craft-moran-ocr): OCR pipeline combining CRAFT detection with MORAN recognition to deliver practical text extraction workflows.
 - 🌤️ [**vue-weather-widget**](https://github.com/dipu-bd/vue-weather-widget): Frontend-focused weather product showcasing API integration and clean UI component design.
+- 🤖 [**craft-moran-ocr**](https://github.com/dipu-bd/craft-moran-ocr): OCR pipeline combining CRAFT detection with MORAN recognition to deliver practical text extraction workflows.
 
 ## Highlights
 
