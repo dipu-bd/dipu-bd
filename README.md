@@ -33,7 +33,7 @@ Fast-forward: your team ← sudipto
 | [cipherlib](https://github.com/bitanon/cipherlib) | Symmetric ciphers, AEAD and post-quantum ML-KEM | ![stars](https://img.shields.io/github/stars/bitanon/cipherlib?style=flat-square&label=%E2%98%85) | [![pub](https://img.shields.io/pub/dm/cipherlib?style=flat-square)](https://pub.dev/packages/cipherlib) |
 | [convertlib](https://github.com/bitanon/convertlib) | Fast, error-resilient, zero-dependency codecs | ![stars](https://img.shields.io/github/stars/bitanon/convertlib?style=flat-square&label=%E2%98%85) | [![pub](https://img.shields.io/pub/dm/convertlib?style=flat-square)](https://pub.dev/packages/convertlib) |
 
-Benchmarks are public on [bitanon.dev](https://bitanon.dev).
+Benchmarks are public on [bitanon.dev](https://bitanon.dev/benchmarks).
 
 ## Open source
 
