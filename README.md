@@ -5,7 +5,8 @@
     <a href="https://calendly.com/sudipto-chandra/15min">Book a call</a> ·
     <a href="https://www.linkedin.com/in/sudiptochandra">LinkedIn</a> ·
     <a href="https://bitanon.dev">bitanon.dev</a> ·
-    <a href="mailto:dipu.sudipta@gmail.com">Email</a>
+    <a href="mailto:dipu.sudipta@gmail.com">Email</a> ·
+    <a href="https://paypal.me/bitan0n">Sponsor</a>
   </p>
   <p>
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
