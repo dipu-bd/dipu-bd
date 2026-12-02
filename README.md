@@ -1,8 +1,5 @@
 <div align="center">
   <h1>Sudipto Chandra</h1>
-  <p><strong>Senior Software Engineer</strong> at group.one · Dubai, UAE</p>
-  <p>Nine years shipping web platforms, real-time video and identity systems for SaaS, public-sector and banking clients.<br/>
-  Open to full-time roles and contract work.</p>
   <p>
     <a href="https://dipu-bd.github.io/"><b>Website</b></a> ·
     <a href="https://calendly.com/sudipto-chandra/15min">Book a 15-min call</a> ·
