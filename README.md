@@ -2,7 +2,7 @@
   <h1>Sudipto Chandra</h1>
   <p>
     <a href="https://dipu-bd.github.io/"><b>Website</b></a> ·
-    <a href="https://calendly.com/sudipto-chandra/15min">Book a 15-min call</a> ·
+    <a href="https://calendly.com/sudipto-chandra/15min">Book a call</a> ·
     <a href="https://www.linkedin.com/in/sudiptochandra">LinkedIn</a> ·
     <a href="https://bitanon.dev">bitanon.dev</a> ·
     <a href="mailto:dipu.sudipta@gmail.com">Email</a>
@@ -50,4 +50,4 @@ Benchmarks are public on [bitanon.dev](https://bitanon.dev/benchmarks).
 - Full-stack product work with React and TypeScript, plus cross-platform apps with Flutter.
 - Identity, security and performance-sensitive systems.
 
-> Hiring, or need a contractor? See [dipu-bd.github.io](https://dipu-bd.github.io/) or [book a 15-minute call](https://calendly.com/sudipto-chandra/15min).
+> Hiring, or need a contractor? See [dipu-bd.github.io](https://dipu-bd.github.io/) or [book a call](https://calendly.com/sudipto-chandra/15min).
