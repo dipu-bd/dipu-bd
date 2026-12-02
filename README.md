@@ -25,7 +25,7 @@ Fast-forward: your team ← sudipto
 
 ## bitanon.dev
 
-[**bitanon.dev**](https://bitanon.dev) is where I publish the libraries I'm proudest of: pure-Dart packages that are correct, fast, and built to last.
+[**bitanon.dev**](https://bitanon.dev) is where I publish libraries and software that I really care about.
 
 | Package | What it is | Stars | pub.dev |
 | --- | --- | --- | --- |
